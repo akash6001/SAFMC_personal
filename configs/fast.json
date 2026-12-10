@@ -1,0 +1,3 @@
+{
+  "sim": {"tof_hz": 7.5, "decision_hz": 4.0, "comms_hz": 10.0}
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "Point px4.params_file at a QGroundControl .params export (e.g. px4-backup/drone8-params-2026-12-04.params); MPC_* values in it override the PX4 defaults used here.",
+  "px4": {"params_file": "px4-backup/drone8-params-2026-12-04.params"}
+}

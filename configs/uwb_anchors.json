@@ -1,0 +1,8 @@
+{
+  "_comment": "Hypothetical: UWB tag on every drone + 7 anchors (rule 3.3.1.17: max 10 aids in Known Search Area + VRA, unlimited in Start Area, none in the Unknown Search Area). Landed drones also act as anchors (Land & Localize).",
+  "loc": {"method": "uwb_ekf"},
+  "uwb": {"enabled": true,
+          "anchors": [[1.0, 1.0, 1.5], [17.0, 1.0, 1.5], [1.0, 4.5, 1.5], [17.0, 4.5, 1.5],
+                      [0.3, 11.2, 1.5], [10.7, 11.2, 1.5], [17.7, 11.2, 1.5]],
+          "landed_drones_as_anchors": true}
+}
